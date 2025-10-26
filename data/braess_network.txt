@@ -1,0 +1,7 @@
+# Braess network example (node ids are integers)
+# from to free_flow_time capacity name
+0 1 10 100 a
+1 3 10 100 b
+0 2 10 100 c
+2 3 10 100 d
+1 2 0 100 e
